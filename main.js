@@ -70,8 +70,7 @@ const publications = [
     authorsHtml: "<strong>Zhanpeng Zhang</strong>, Jiale Wang, Ming Xia, Chuang Shi, Weisong Wen, and Deyou Zhang",
     venue: "IEEE Transactions on Instrumentation and Measurement, 2025",
     image: "assets/Pub-TIM.png",
-    manuscriptUrl: "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=10.1109%2FTIM.2025.3568977",
-    datasetUrl: null
+    manuscriptUrl: "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=10.1109%2FTIM.2025.3568977"
   },
   {
     status: "published",
@@ -79,8 +78,7 @@ const publications = [
     authorsHtml: "<strong>Zhanpeng Zhang</strong>, Yirui Guo, Lanzhi Duan, Xin Xie, Jiaojiao Yao, Changhai Wang, Daofei Li, and Ming Xia",
     venue: "20th IEEE International Conference on Control and Automation (ICCA), 2026",
     image: "assets/Pub-ICCA.png",
-    manuscriptUrl: null,
-    datasetUrl: null
+    manuscriptUrl: null
   },
   {
     status: "published",
@@ -88,8 +86,7 @@ const publications = [
     authorsHtml: "<strong>Zhanpeng Zhang</strong>, Jiale Wang, Ming Xia, Deyou Zhang, Shengmao Que, and Chuang Shi",
     venue: "IEEE 23rd International Conference on Industrial Informatics (INDIN), 2025",
     image: "assets/Pub-INDIN.png",
-    manuscriptUrl: "https://ieeexplore.ieee.org/document/11279464/",
-    datasetUrl: null
+    manuscriptUrl: "https://ieeexplore.ieee.org/document/11279464/"
   },
   {
     status: "published",
@@ -97,8 +94,7 @@ const publications = [
     authorsHtml: "<strong>Zhanpeng Zhang</strong>, Ming Xia, Jiale Wang, Weisong Wen, Chuang Shi, Yunfeng Shan, and Xinqi Tian",
     venue: "14th International Conference on Indoor Positioning and Indoor Navigation (IPIN), 2024",
     image: "assets/Pub-IPIN.png",
-    manuscriptUrl: "https://ieeexplore.ieee.org/document/10786173/",
-    datasetUrl: null
+    manuscriptUrl: "https://ieeexplore.ieee.org/document/10786173/"
   },
   {
     status: "published",
@@ -106,8 +102,7 @@ const publications = [
     authorsHtml: "Jiale Wang, Zhanyan Ren, <strong>Zhanpeng Zhang</strong>, Ming Xia, and Chuang Shi",
     venue: "IEEE Transactions on Instrumentation and Measurement, 2026",
     image: "assets/Pub-TIM2.png",
-    manuscriptUrl: "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=10.1109%2FTIM.2026.3687298",
-    datasetUrl: null
+    manuscriptUrl: "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=10.1109%2FTIM.2026.3687298"
   },
   {
     status: "published",
@@ -115,8 +110,7 @@ const publications = [
     authorsHtml: "Jiale Wang, Lanzhi Duan, <strong>Zhanpeng Zhang</strong>, Ming Xia, and Chuang Shi",
     venue: "IEEE Sensors Journal, 2026",
     image: "assets/Pub-SensorsJ.png",
-    manuscriptUrl: "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=10.1109%2FJSEN.2026.3681701",
-    datasetUrl: null
+    manuscriptUrl: "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=10.1109%2FJSEN.2026.3681701"
   },
   {
     status: "published",
@@ -124,8 +118,7 @@ const publications = [
     authorsHtml: "Yirui Guo, <strong>Zhanpeng Zhang</strong>, Yuanyuan Liu, and Zhanyan Ren",
     venue: "20th IEEE International Conference on Control and Automation (ICCA), 2026",
     image: "assets/Pub-ICCA2.png",
-    manuscriptUrl: null,
-    datasetUrl: null
+    manuscriptUrl: null
   },
   {
     status: "under-review",
@@ -133,8 +126,7 @@ const publications = [
     authorsHtml: "<strong>Zhanpeng Zhang</strong>, et al. <span class=\"publication-note\">(full author list omitted in the anonymized review manuscript)</span>",
     venue: "ACM IMWUT / UbiComp, under review",
     image: "assets/Rev-Ubi.png",
-    manuscriptUrl: null,
-    datasetUrl: null
+    manuscriptUrl: null
   },
   {
     status: "under-review",
@@ -142,8 +134,7 @@ const publications = [
     authorsHtml: "<strong>Zhanpeng Zhang</strong>, et al. <span class=\"publication-note\">(full author list omitted in the anonymized review manuscript)</span>",
     venue: "IEEE Transactions on Industrial Informatics, under review",
     image: "assets/Rev-TII.png",
-    manuscriptUrl: null,
-    datasetUrl: null
+    manuscriptUrl: null
   }
 ];
 
@@ -347,10 +338,6 @@ publicationGroups.forEach((group) => {
     const manuscriptLink = paper.manuscriptUrl
       ? `<a href="${paper.manuscriptUrl}" target="_blank" rel="noreferrer">Manuscript</a>`
       : `<span class="publication-link-placeholder">Manuscript</span>`;
-    const datasetLink = paper.datasetUrl
-      ? `<a href="${paper.datasetUrl}" target="_blank" rel="noreferrer">Dataset</a>`
-      : `<span class="publication-link-placeholder">Dataset</span>`;
-
     article.innerHTML = `
       <div class="publication-media">
         <img class="publication-image" src="${paper.image}" alt="Preview image for ${paper.title}">
@@ -361,7 +348,6 @@ publicationGroups.forEach((group) => {
         <p class="publication-venue">${paper.venue}</p>
         <div class="publication-links">
           ${manuscriptLink}
-          ${datasetLink}
         </div>
       </div>
     `;
