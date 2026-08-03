@@ -135,7 +135,7 @@ const publications = [
   {
     status: "under-review",
     title: "WiLiLoc: WiFi-Guided LiDAR Localization with Degeneracy-Resilient Retrieval and Compact Candidate Selection",
-    authorsHtml: "<strong>Zhanpeng Zhang</strong>, et al.",
+    authorsHtml: "<strong>Zhanpeng Zhang</strong>, et al. <span class=\"publication-note\">(full author list omitted in the anonymized review manuscript)</span>",
     venue: "AAAI Conference on Artificial Intelligence (AAAI), under review",
     image: "assets/AAAI-WiLiLoc.png",
     manuscriptUrl: null
@@ -143,7 +143,7 @@ const publications = [
   {
     status: "under-review",
     title: "CoLorWear: A Benchmark for Collaborative Long-Range Pedestrian Localization Using Consumer-Grade Wearable Devices",
-    authorsHtml: "<strong>Zhanpeng Zhang</strong>, et al.",
+    authorsHtml: "<strong>Zhanpeng Zhang</strong>, et al. <span class=\"publication-note\">(full author list omitted in the anonymized review manuscript)</span>",
     venue: "AAAI Conference on Artificial Intelligence (AAAI), under review",
     image: "assets/AAAI-Color.png",
     manuscriptUrl: null
