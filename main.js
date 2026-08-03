@@ -21,7 +21,13 @@ const newsItems = [
 
 const experienceItems = [
   {
-    date: "Dec. 2025 - Present",
+    date: "Jul. 2026 - Present",
+    role: "Robotics Multimodal Perception and VLA Engineer Intern",
+    organization: "Beijing Institute for General Artificial Intelligence (BIGAI)",
+    detail: "Working on LiDAR-camera-IMU real-time localization for GPU-cabinet inspection robot dogs, and stereo-vision hand-object capture/reconstruction pipelines for dexterous-hand and humanoid-robot training data."
+  },
+  {
+    date: "Dec. 2025 - Jun. 2026",
     role: "Research Intern",
     organization: "Samsung Research, Advanced Technology Lab"
   },
@@ -43,6 +49,12 @@ const experienceItems = [
 ];
 
 const organizations = [
+  {
+    name: "BIGAI",
+    note: "General Physical AI R&D Department",
+    image: "assets/BIGAI.png",
+    alt: "BIGAI logo"
+  },
   {
     name: "Samsung Research",
     note: "Advanced Technology Lab",
@@ -118,6 +130,22 @@ const publications = [
     authorsHtml: "Yirui Guo, <strong>Zhanpeng Zhang</strong>, Yuanyuan Liu, and Zhanyan Ren",
     venue: "20th IEEE International Conference on Control and Automation (ICCA), 2026",
     image: "assets/Pub-ICCA2.png",
+    manuscriptUrl: null
+  },
+  {
+    status: "under-review",
+    title: "WiLiLoc: WiFi-Guided LiDAR Localization with Degeneracy-Resilient Retrieval and Compact Candidate Selection",
+    authorsHtml: "<strong>Zhanpeng Zhang</strong>, et al.",
+    venue: "AAAI Conference on Artificial Intelligence (AAAI), under review",
+    image: "assets/AAAI-WiLiLoc.png",
+    manuscriptUrl: null
+  },
+  {
+    status: "under-review",
+    title: "CoLorWear: A Benchmark for Collaborative Long-Range Pedestrian Localization Using Consumer-Grade Wearable Devices",
+    authorsHtml: "<strong>Zhanpeng Zhang</strong>, et al.",
+    venue: "AAAI Conference on Artificial Intelligence (AAAI), under review",
+    image: "assets/AAAI-Color.png",
     manuscriptUrl: null
   },
   {
