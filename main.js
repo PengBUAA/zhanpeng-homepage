@@ -23,8 +23,7 @@ const experienceItems = [
   {
     date: "Jul. 2026 - Present",
     role: "Robotics Multimodal Perception and VLA Engineer Intern",
-    organization: "Beijing Institute for General Artificial Intelligence (BIGAI)",
-    detail: "Working on LiDAR-camera-IMU real-time localization for GPU-cabinet inspection robot dogs, and stereo-vision hand-object capture/reconstruction pipelines for dexterous-hand and humanoid-robot training data."
+    organization: "Beijing Institute for General Artificial Intelligence (BIGAI)"
   },
   {
     date: "Dec. 2025 - Jun. 2026",
