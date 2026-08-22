@@ -5,7 +5,7 @@ const profile = {
   location: "Beijing, China",
   advisor: "Prof. Chuang Shi",
   email: "zhanpeng_zhang@buaa.edu.cn",
-  cv: "cv-tao-yu.html",
+  cv: "page1.html",
   cvPdf: "assets/Zhanpeng_Zhang-CV-Tao-Yu.pdf",
   image: "assets/Fig.png"
 };
