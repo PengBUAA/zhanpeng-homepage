@@ -5,7 +5,8 @@ const profile = {
   location: "Beijing, China",
   advisor: "Prof. Chuang Shi",
   email: "zhanpeng_zhang@buaa.edu.cn",
-  cv: "assets/Zhanpeng_Zhang-CV.pdf",
+  cv: "cv-tao-yu.html",
+  cvPdf: "assets/Zhanpeng_Zhang-CV-Tao-Yu.pdf",
   image: "assets/Fig.png"
 };
 
@@ -304,6 +305,7 @@ function profileCardMarkup() {
       </div>
       <div class="profile-actions">
         <a href="${profile.cv}" target="_blank" rel="noreferrer">CV</a>
+        <a href="${profile.cvPdf}" target="_blank" rel="noreferrer">PDF</a>
         <a href="mailto:${profile.email}">Email</a>
       </div>
     </div>
