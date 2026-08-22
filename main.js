@@ -12,7 +12,7 @@ const profile = {
 
 const newsItems = [
   { text: "05/2026. Served as Session Co-Chair at the 20th IEEE International Conference on Control and Automation (ICCA 2026)." },
-  { text: "04/2026. Received the Outstanding Youth Medal at Beihang University." },
+  { text: "04/2026. Received the Beihang Youth May Fourth Medal at Beihang University." },
   { text: "04/2026. Our paper was accepted by IEEE Transactions on Instrumentation and Measurement." },
   { text: "04/2026. Our paper was accepted by IEEE Sensors Journal." },
   { text: "12/2025. Received the Shen Yuan Medal at Beihang University." },
@@ -169,7 +169,7 @@ const publications = [
 const awards = [
   {
     year: "2026",
-    title: "Outstanding Youth Medal, Beihang University",
+    title: "Beihang Youth May Fourth Medal, Beihang University",
     detail: "Highest university award for leadership and service. Only 10 graduate students are selected annually.",
     badge: "Highest University Award",
     icon: "medal",
